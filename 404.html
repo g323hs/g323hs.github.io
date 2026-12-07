@@ -6,15 +6,15 @@
   <title>George Hildick-Smith</title>
   <meta name="robots" content="noindex" />
   <script>
-    // Any other address on this site goes to george-hs.duckdns.org when that site is up, and to the CV
+    // Any other address on this site goes to georgehs.com when that site is up, and to the CV
     // on this site when it isn't.
     (function () {
       var img = new Image(), done = false;
       function go(url) { if (done) return; done = true; window.location.replace(url); }
       var timer = setTimeout(function () { go("/"); }, 2500);
-      img.onload = function () { clearTimeout(timer); go("https://george-hs.duckdns.org/"); };
+      img.onload = function () { clearTimeout(timer); go("https://georgehs.com/"); };
       img.onerror = function () { clearTimeout(timer); go("/"); };
-      img.src = "https://george-hs.duckdns.org/favicon.svg?check=" + Date.now();
+      img.src = "https://georgehs.com/favicon.svg?check=" + Date.now();
     })();
   </script>
   <style>
@@ -24,6 +24,6 @@
   </style>
 </head>
 <body>
-  <p>One moment&hellip; <a href="https://george-hs.duckdns.org/">george-hs.duckdns.org</a> or <a href="/">my CV</a>.</p>
+  <p>One moment&hellip; <a href="https://georgehs.com/">georgehs.com</a> or <a href="/">my CV</a>.</p>
 </body>
 </html>

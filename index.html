@@ -146,7 +146,7 @@
     @media (max-width: 640px) { .skill-chips { grid-template-columns: repeat(2, 1fr); } }
   </style>
   <script>
-    // This page forwards to george-hs.duckdns.org when that site is up. Loading its icon proves the
+    // This page forwards to georgehs.com when that site is up. Loading its icon proves the
     // site is really serving (a down server or an error page can't be loaded as an image), so if the
     // check fails or takes more than a few seconds, the CV below is shown instead.
     (function () {
@@ -159,10 +159,10 @@
       img.onload = function () {
         if (done) return;
         done = true; clearTimeout(timer);
-        window.location.replace("https://george-hs.duckdns.org/");
+        window.location.replace("https://georgehs.com/");
       };
       img.onerror = function () { clearTimeout(timer); show(); };
-      img.src = "https://george-hs.duckdns.org/favicon.svg?check=" + Date.now();
+      img.src = "https://georgehs.com/favicon.svg?check=" + Date.now();
       setTimeout(show, 4000); // a last safety net: never leave the page blank
     })();
   </script>
@@ -174,14 +174,14 @@
       <h1>George Hildick-Smith</h1>
       <p class="contact-line">
         <span class="contact-item">
-          <a href="https://george-hs.duckdns.org" target="_blank" rel="noopener">
+          <a href="https://georgehs.com" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
             Website
           </a>
           <span class="popover">
             <span class="popover-box">
-              <span class="popover-text">https://george-hs.duckdns.org</span>
-              <button type="button" class="copy-btn" data-copy="https://george-hs.duckdns.org" aria-label="Copy website link">Copy</button>
+              <span class="popover-text">https://georgehs.com</span>
+              <button type="button" class="copy-btn" data-copy="https://georgehs.com" aria-label="Copy website link">Copy</button>
             </span>
           </span>
         </span>
@@ -227,11 +227,7 @@
       </p>
 
       <p class="bio">
-        Oxford MMSC graduate and Durham First Class mathematics graduate, with a
-        strong quantitative and computational foundation and practical programming skills in
-        Python, R, Java, and SQL. Focused on applying mathematical modelling and rigorous
-        problem solving to practical problems that rely on data. Experienced in building
-        automated software tools and data analysis systems.
+        Oxford MMSC graduate and Durham First Class mathematics graduate, with a strong quantitative and computational foundation and practical programming skills in Python, R, Java, and SQL. Focused on applying mathematical modelling and rigorous problem solving to practical problems that rely on data. Experienced in building automated software tools and data analysis systems.
       </p>
 
       <a class="btn" href="cv.pdf">Download as PDF</a>
@@ -243,23 +239,24 @@
             <h3>Masters in Mathematical Modelling and Scientific Computing (MMSC)</h3>
             <span class="entry-date">10/2025&ndash;09/2026</span>
           </div>
-          <div class="entry-sub"><span>University of Oxford, Corpus Christi College</span><span class="entry-loc">Oxford&mdash;OX1 4JF</span></div>
+          <div class="entry-sub"><span>University of Oxford: Corpus Christi College</span><span class="entry-loc">Oxford&mdash;OX1 4JF</span></div>
           <ul class="entry-details">
             <li>Distinction overall, with written components averaging 84% and a weighted average mark of 75%.</li>
-            <li>Awarded an industrially funded scholarship by the Mathematical Institute for exceptional academic merit.</li>
+            <li>Awarded an <a href="https://www.maths.ox.ac.uk/node/69839" target="_blank" rel="noopener">industrially funded scholarship</a> by the Mathematical Institute for exceptional academic merit.</li>
+            <li>Dissertation sponsored by Boston Scientific: built and analysed a mathematical model, using analytical techniques to derive its properties, and built Python data pipelines to extract data from CT scans and inform the model to create actionable results.</li>
             <li>President of Corpus Christi College Running Club (2026).</li>
             <li>Member of Keble College Badminton Team (2026).</li>
           </ul>
         </div>
         <div class="entry">
           <div class="entry-header">
-            <h3>BSc Mathematics (G100)</h3>
+            <h3>Bachelor of Science: Mathematics (G100)</h3>
             <span class="entry-date">09/2022&ndash;07/2025</span>
           </div>
-          <div class="entry-sub"><span>Durham University, Hatfield College</span><span class="entry-loc">Durham&mdash;DH1 3RQ</span></div>
+          <div class="entry-sub"><span>Durham University: Hatfield College</span><span class="entry-loc">Durham&mdash;DH1 3RQ</span></div>
           <ul class="entry-details">
-            <li>First Class Honours, with an average of 84%.</li>
-            <li>Awarded the Baxter Prize (2023) and named College Scholar (2023, 2024).</li>
+            <li>First Class Honours degree with an average of 84%.</li>
+            <li>Awarded the Baxter prize (2023) and named College Scholar (2023) (2024).</li>
             <li>Captain of Hatfield Badminton Men&rsquo;s team (2023&ndash;2025).</li>
           </ul>
         </div>
@@ -268,7 +265,7 @@
             <h3>A-Levels</h3>
             <span class="entry-date">09/2020&ndash;07/2022</span>
           </div>
-          <div class="entry-sub"><span>Brighton Hove and Sussex Sixth Form College</span><span class="entry-loc">Hove&mdash;BNH</span></div>
+          <div class="entry-sub"><span>Brighton Hove And Sussex Sixth Form College</span><span class="entry-loc">Hove&mdash;BNH</span></div>
           <ul class="entry-details">
             <li>Mathematics, Further Mathematics, Physics, Computer Science &mdash; A* in all.</li>
           </ul>
@@ -280,9 +277,8 @@
           </div>
           <div class="entry-sub"><span>Warden Park Secondary Academy</span><span class="entry-loc">Haywards Heath&mdash;WSX</span></div>
           <ul class="entry-details">
-            <li>AS-Level Computer Science &mdash; A.</li>
             <li>9s &mdash; Mathematics, Further Mathematics, Physics, Computer Science, Finance, Biology, Chemistry, Graphics, Geography.</li>
-            <li>7s &mdash; Spanish, English Literature, English Language.</li>
+            <li>7s &mdash; Spanish, English Literature, English Language; AS Computer Science &mdash; A.</li>
           </ul>
         </div>
       </div>
@@ -291,14 +287,15 @@
       <div class="entries">
         <div class="entry">
           <div class="entry-header">
-            <h3>Audit Internship</h3>
-            <span class="entry-date">05/2024&ndash;07/2024</span>
+            <h3>Full-Stack Web Developer</h3>
+            <span class="entry-date">10/2026&ndash;Current</span>
           </div>
-          <div class="entry-sub"><span>PricewaterhouseCoopers</span><span class="entry-loc">Guernsey&mdash;GY1 4ND</span></div>
+          <div class="entry-sub"><span>Self-employed</span><span class="entry-loc">Burgess Hill&mdash;RH15 0RA</span></div>
           <ul class="entry-details">
-            <li>Independently designed and built a software tool to automate account balance verification and generate detailed summary reports, eliminating substantial manual work and improving accuracy across all future engagements.</li>
-            <li>Achieved two ACCA qualifications (Financial Accounting, Management Accounting) during the internship.</li>
-            <li>Utilised Excel extensively for data analysis and reporting, contributing to accurate and timely audit deliverables.</li>
+            <li>Independently designed and built a prototype website for a local pizza business, online-ordering and updateable content.</li>
+            <li>Built a JavaScript front end and a hosted database (using Sanity).</li>
+            <li>Implemented an instant alert system that notifies the staff the moment an order is placed.</li>
+            <li>Connected a content-management studio so the owner can update the website. I focused on accessibility, validation, and usability.</li>
           </ul>
         </div>
         <div class="entry">
@@ -306,11 +303,23 @@
             <h3>Online Tutor</h3>
             <span class="entry-date">02/2023&ndash;Current</span>
           </div>
-          <div class="entry-sub"><span>MyTutor</span><span class="entry-loc">Online</span></div>
+          <div class="entry-sub"><span>Self-employed</span><span class="entry-loc">Online</span></div>
           <ul class="entry-details">
-            <li>Tutored 10+ students across GCSE, A-level, and university level in Mathematics, Physics, Computer Science, and programming, consistently supporting measurable grade improvements.</li>
-            <li>Designed tailored lesson programmes for each student, drawing on a broad subject knowledge base to connect material to real-world applications.</li>
-            <li>Built strong rapport with students and parents; adapted teaching approaches to individual learning styles using computational tools to make abstract ideas accessible.</li>
+            <li>Tutored 10+ students across GCSE, A-level and university level in Mathematics, Physics, Computer Science and programming, consistently supporting measurable grade improvements.</li>
+            <li>Designed tailored lesson programmes for each student, using broad subject knowledge to connect material to real-world applications.</li>
+            <li>Built strong rapport with students and parents; adapted teaching to individuals using digital tools to make abstract ideas accessible.</li>
+          </ul>
+        </div>
+        <div class="entry">
+          <div class="entry-header">
+            <h3>Audit Internship</h3>
+            <span class="entry-date">05/2024&ndash;07/2024</span>
+          </div>
+          <div class="entry-sub"><span>PricewaterhouseCoopers</span><span class="entry-loc">Guernsey&mdash;GY1 4ND</span></div>
+          <ul class="entry-details">
+            <li>Independently designed and built a software tool to automate account balance verification and generate detailed summary reports, eliminating substantial manual work and improving accuracy across all future engagements.</li>
+            <li>Achieved two ACCA qualifications in Financial Accounting and Management Accounting during the internship.</li>
+            <li>Utilised Excel extensively for data analysis and reporting, contributing to accurate and timely audit deliverables.</li>
           </ul>
         </div>
       </div>
